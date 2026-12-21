@@ -7,12 +7,13 @@ sean@homelab:~$ tree -L 2 ~/homelab
 ```
 
 ```
-homelab/                        # Proxmox on a repurposed ex-university desktop
+homelab/                        # Proxmox on two repurposed machines
 ├── pfsense/                    # firewall/router VM, isolated LAN segment
 ├── pihole-unbound/             # network-wide DNS filtering + recursive DNSSEC resolver
 ├── tailscale/                  # remote access without opening ports
 ├── metasploitable2/            # the thing I'm allowed to break
-└── TODO                        # VLANs, Wazuh SIEM, a honeypot, a real pentest sandbox
+├── siem/                       # ThinkServer TS140 + Wazuh, work in progress
+└── TODO                        # a honeypot, VLANs, Suricata, a real pentest sandbox
 ```
 
 | Repo | What it is |
